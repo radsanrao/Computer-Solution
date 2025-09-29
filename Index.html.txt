@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Solution | Products & Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="hero">
+    <h1>🖥️ Computer Solution</h1>
+    <p>Your one-stop hub for Computer Products & Solutions</p>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#posts">Latest Posts</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2>💻 Featured Products</h2>
+    <div class="product">
+      <img src="assets/laptop.png" alt="Laptop">
+      <h3>High Performance Laptop</h3>
+      <p>12th Gen Intel i7, 16GB RAM, 512GB SSD.</p>
+    </div>
+    <div class="product">
+      <img src="assets/mouse.png" alt="Mouse">
+      <h3>Gaming Mouse</h3>
+      <p>Ergonomic design, RGB lighting, 7 buttons.</p>
+    </div>
+    <div class="product">
+      <img src="assets/keyboard.png" alt="Keyboard">
+      <h3>Mechanical Keyboard</h3>
+      <p>Blue switches, backlit, perfect for gaming & work.</p>
+    </div>
+  </section>
+
+  <!-- Latest Posts Section -->
+  <section id="posts">
+    <h2>📰 Latest Posts</h2>
+    <article>
+      <h3>Top 5 Laptops in 2024</h3>
+      <p>A quick guide on the latest laptops that offer performance and value.</p>
+    </article>
+    <article>
+      <h3>How to Build a Gaming PC</h3>
+      <p>Step-by-step tips to build an affordable gaming system.</p>
+    </article>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>ℹ️ About Us</h2>
+    <p>
+      <b>Computer Solution</b> is a trusted website for the latest computer product 
+      reviews, guides, and solutions. Built with ❤️ by <b>Sandeep Rao</b>.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    (c) 2024 Computer Solution | All Rights Reserved
+  </footer>
+</body>
+</html>
