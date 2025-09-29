@@ -1,0 +1,66 @@
+﻿body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+header.hero {
+  background: linear-gradient(135deg, #007BFF, #28A745);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header.hero nav {
+  margin-top: 15px;
+}
+header.hero nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+header.hero nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+section h2 {
+  color: #007BFF;
+  margin-bottom: 20px;
+}
+
+.product {
+  display: inline-block;
+  width: 250px;
+  margin: 15px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.15);
+}
+.product img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+article {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.15);
+}
+
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
